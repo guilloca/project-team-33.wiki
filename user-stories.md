@@ -1,1 +1,1 @@
-As a user, I would like to easily choose a location with the cursor to determine if I hit or missed my enemy.
+As a user, I would like to easily choose a location with the cursor to determine if I hit or missed my enemy. I would like the UI to show where my cursor is about to select a location, before clicking the location.
