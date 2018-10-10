@@ -1,1 +1,1 @@
-User stories
+As a user, I would like to easily choose a location with the cursor to determine if I hit or missed my enemy.
